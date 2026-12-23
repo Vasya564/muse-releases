@@ -4,13 +4,11 @@ A Mac menu bar app: clipboard history over any app, Movie Mode for a Samsung TV,
 
 ## Install
 
-Needs a Mac with Apple Silicon. Made and tested on macOS 26. Paste into Terminal:
+**[Download MUSE.dmg](https://github.com/Vasya564/muse-releases/releases/latest/download/MUSE.dmg)** (a Mac with Apple Silicon; made and tested on macOS 26)
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/Vasya564/muse-releases/main/install.sh | bash
-```
-
-MUSE is not notarized by Apple, so a copy downloaded in a browser is stopped by macOS. The command above avoids that.
+1. Open the file and drag MUSE to Applications.
+2. Open MUSE from Applications. MUSE is not notarized by Apple, so macOS will not open it the first time: press **Done**.
+3. Open System Settings › Privacy & Security, scroll down and press **Open Anyway**. This is needed only once; updates do not ask again.
 
 ## Updates
 
